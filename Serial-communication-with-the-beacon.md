@@ -11,3 +11,10 @@ Every command is composed of 3 mains part :
 2 possibilities:
 -"pswd,n,x,y" (for the coord part)
 -"pswd,nString"(for all the other parts)
+
+n list : 
+-0 coordinates
+-1 name of the beacon
+-2 description
+-3 local news
+-4 owner
